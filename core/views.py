@@ -7,6 +7,7 @@ from django.contrib import messages
 from django.contrib.auth.decorators import login_required
 from django.contrib.auth.mixins import LoginRequiredMixin
 from django.core.exceptions import ObjectDoesNotExist
+from django.http import JsonResponse, HttpResponse
 from django.shortcuts import redirect
 from django.shortcuts import render, get_object_or_404
 from django.utils import timezone
@@ -517,3 +518,28 @@ class RequestRefundView(View):
             except ObjectDoesNotExist:
                 messages.info(self.request, "This order does not exist.")
                 return redirect("core:request-refund")
+
+
+def health_check(request):
+    return JsonResponse({"status": "ok"})
+
+def about(request):
+    return HttpResponse('''
+        <html>
+        <head>
+            <title>About</title>
+            <style>
+                body { font-family: Arial, sans-serif; text-align: center; margin-top: 50px; }
+                .card { border: 1px solid #ccc; padding: 20px; border-radius: 10px; display: inline-block; box-shadow: 2px 2px 12px #aaa; }
+            </style>
+        </head>
+        <body>
+            <div class="card">
+                <h2>Thông tin sinh viên</h2>
+                <p><strong>Họ tên:</strong> Nguyễn Văn A</p>
+                <p><strong>Mã số sinh viên:</strong> 12345678</p>
+                <p><strong>Lớp:</strong> KTPM01</p>
+            </div>
+        </body>
+        </html>
+    ''')
