@@ -536,9 +536,9 @@ def about(request):
         <body>
             <div class="card">
                 <h2>Thông tin sinh viên</h2>
-                <p><strong>Họ tên:</strong> Nguyễn Văn A</p>
-                <p><strong>Mã số sinh viên:</strong> 12345678</p>
-                <p><strong>Lớp:</strong> KTPM01</p>
+                <p><strong>Họ tên:</strong> Cao Xuân Đạt</p>
+                <p><strong>Mã số sinh viên:</strong> 2251220231</p>
+                <p><strong>Lớp:</strong> 22CT3</p>
             </div>
         </body>
         </html>
