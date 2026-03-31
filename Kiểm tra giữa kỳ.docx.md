@@ -8,11 +8,11 @@ Làm việc với project thực tế từ GitHub
 
 Triển khai hệ thống gồm Backend \+ Frontend \+ Database
 
-2. ## **YÊU CẦU**
+1. ## **YÊU CẦU**
 
 Làm cá nhân (mỗi sinh viên 1 bài)
 
-1. ### **Tạo project** 
+1. ### **Tạo project**
 
 Cách 1:
 
@@ -40,7 +40,7 @@ Database:
 
 lưu trữ dữ liệu thực (bắt buộc)
 
-2. ### **Git** 
+1. ### **Git**
 
 2.1. Tạo repository riêng
 
@@ -52,7 +52,7 @@ message rõ ràng
 
 2.3. Có ít nhất 3 branch (main/master, develop, feature)
 
-3. ### **Tính năng ứng dụng**
+1. ### **Tính năng ứng dụng**
 
 *3.1 Trang thông tin cá nhân*
 
@@ -86,7 +86,7 @@ DB\_HOST / DB\_URL
 
 APP\_NAME
 
-4. ### **Database**
+1. ### **Database**
 
 Ứng dụng sử dụng database:
 
@@ -94,7 +94,7 @@ MySQL / PostgreSQL / MongoDB / ...
 
 Không được dùng dữ liệu hard-code
 
-5. ### **Docker**
+1. ### **Docker**
 
 Phải có Dockerfile cho:
 
@@ -106,7 +106,7 @@ Database chạy container riêng
 
 ---
 
-6. ### **Docker Compose**
+1. ### **Docker Compose**
 
 Phải có file docker-compose.yml
 
@@ -122,7 +122,7 @@ Database
 
 ---
 
-7. ### **Docker Hub**
+1. ### **Docker Hub**
 
 Build image:
 
@@ -132,7 +132,7 @@ Frontend
 
 Push lên Docker Hub
 
-3. ## **SẢN PHẨM NỘP**
+1. ## **SẢN PHẨM NỘP**
 
    1. ### **File tài liệu (.pdf hoặc .docx):**
 
@@ -150,13 +150,14 @@ Phần B: Minh chứng
 - Link repository GitHub  
 - Link Docker Hub  
 - Ảnh chụp:  
-* Ảnh VSCode thể hiện lịch sử  
-* Ảnh github.com hiển thị danh sách các branch  
-* Ảnh Docker đã cài đặt xong các ứng dụng  
-* Trang /about  
-* Endpoint /health hoạt động
 
-  2. #### ***CheckList***
+* Ảnh VSCode thể hiện lịch sử  
+- Ảnh github.com hiển thị danh sách các branch  
+- Ảnh Docker đã cài đặt xong các ứng dụng  
+- Trang /about  
+- Endpoint /hea lth hoạt động
+
+  1. #### ***CheckList***
 
 Có commit history
 
