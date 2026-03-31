@@ -1,7 +1,10 @@
 from .base import *
+from decouple import config
 
 DEBUG = True
 ALLOWED_HOSTS = ['127.0.0.1']
+
+APP_NAME = config('APP_NAME', default='DevOpsProject')
 
 INSTALLED_APPS += [
     'debug_toolbar'
