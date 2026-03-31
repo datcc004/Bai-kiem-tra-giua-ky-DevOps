@@ -3,9 +3,9 @@
 ## Phần A: Thông tin chung
 
 **1. Thông tin sinh viên**
-- Họ tên: Nguyễn Văn A (Vui lòng thay đổi)
-- Mã số sinh viên: 12345678 (Vui lòng thay đổi)
-- Lớp: KTPM01 (Vui lòng thay đổi)
+- Họ tên: Cao Xuân Đạt
+- Mã số sinh viên: 2251220231
+- Lớp: 22CT3
 
 **2. Giới thiệu ứng dụng**
 - **Mục đích:** Cung cấp hệ thống thương mại điện tử với đầy đủ quy trình từ xem sản phẩm, thêm vào giỏ hàng đến thanh toán.
